@@ -333,6 +333,20 @@ export const CERTIFICATIONS: Certification[] = [
 
 export const PROJECTS: Project[] = [
 	{
+		id: 'shivdhara',
+		title: 'SHIV DHARA',
+		tagline:
+			'Full-stack spiritual wellness & consultation portal for Vedic Numerology, Vastu Shastra, Meditation, and energized crystal bracelets.',
+		image: '/projects/shivdhara-preview.svg',
+		tags: ['Full Stack', 'Web App', 'E-Commerce', 'Hosted'],
+		status: 'Live Production',
+		year: '2026',
+		github: '',
+		demo: 'https://shivdhara.co.in',
+		metrics: [],
+		featured: true
+	},
+	{
 		id: 'gridtrade',
 		title: 'GridTrade',
 		tagline:

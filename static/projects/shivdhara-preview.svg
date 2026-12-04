@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" role="img" aria-labelledby="title desc">
+  <title id="title">SHIV DHARA — Live Website Preview</title>
+  <desc id="desc">Preview card for the SHIV DHARA spiritual wellness, Vedic Numerology, Vastu Shastra, and crystal boutique portal hosted at shivdhara.co.in.</desc>
+  <defs>
+    <radialGradient id="aura" cx="76%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#d2b86c" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#8c702c" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#15120f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="800" fill="#15120f"/>
+  <rect width="1600" height="800" fill="url(#aura)"/>
+  <rect x="32" y="32" width="1536" height="736" rx="28" fill="#1d1914" stroke="#6b5724" stroke-width="2"/>
+  <circle cx="92" cy="92" r="12" fill="#d97777"/>
+  <circle cx="132" cy="92" r="12" fill="#d3ad4f"/>
+  <circle cx="172" cy="92" r="12" fill="#7eb27b"/>
+  <text x="250" y="102" fill="#b6a98b" font-family="Georgia, serif" font-size="24" letter-spacing="6">SHIVDHARA.CO.IN · LIVE PRODUCTION</text>
+  <text x="140" y="330" fill="#d2b86c" font-family="Georgia, serif" font-size="30" letter-spacing="8">SHIV DHARA</text>
+  <text x="140" y="422" fill="#f3ede0" font-family="Georgia, serif" font-size="72">Vedic Numerology.</text>
+  <text x="140" y="508" fill="#f3ede0" font-family="Georgia, serif" font-size="72">Vastu &amp; Wellness.</text>
+  <text x="142" y="586" fill="#b6a98b" font-family="Arial, sans-serif" font-size="26">Consultations, meditation guidance &amp; energized crystal boutique · Hosted live</text>
+  <g transform="translate(1220, 415)" fill="none" stroke="#d2b86c">
+    <circle cx="0" cy="0" r="165" stroke-width="2" opacity="0.55"/>
+    <circle cx="0" cy="0" r="118" stroke-width="1.5" opacity="0.4"/>
+    <polygon points="0,-145 125,72 -125,72" stroke-width="2.5" opacity="0.75"/>
+    <polygon points="0,145 125,-72 -125,-72" stroke-width="2.5" opacity="0.75"/>
+    <circle cx="0" cy="0" r="16" fill="#d2b86c" stroke="none" opacity="0.9"/>
+  </g>
+</svg>
