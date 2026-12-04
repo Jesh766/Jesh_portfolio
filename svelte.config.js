@@ -9,7 +9,7 @@ const config = {
 	preprocess: vitePreprocess(),
 	kit: {
 		adapter: useVercel
-			? vercel({ runtime: 'nodejs20.x', split: false })
+			? vercel({ runtime: 'nodejs22.x', split: false })
 			: node(),
 		alias: {
 			$components: 'src/lib/components',
